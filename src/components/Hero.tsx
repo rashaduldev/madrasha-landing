@@ -7,9 +7,9 @@ import Link from 'next/link';
 
     const Hero = () => {
       const stats = [
-        { icon: BookOpen, label: 'হিফজ সম্পন্ন', value: '৫০০+' },
-        { icon: Users, label: 'বর্তমান ছাত্র', value: '২০০+' },
-        { icon: Award, label: 'অভিজ্ঞতার বছর', value: '১৫+' }
+        { icon: BookOpen, label: 'হিফজ সম্পন্ন', value: '৫০+' },
+        { icon: Users, label: 'বর্তমান ছাত্র', value: '১০০+' },
+        { icon: Award, label: 'অভিজ্ঞতার বছর', value: '৫+' }
       ];
 
       return (

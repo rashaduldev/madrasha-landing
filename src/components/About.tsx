@@ -2,6 +2,7 @@
 import { motion } from 'framer-motion';
 import { Heart, Target, Users, BookOpen } from 'lucide-react';
 import Image from 'next/image';
+import aboutimg from "../../public/images/about.jpg"
 
 const About = () => {
   const values = [
@@ -69,12 +70,11 @@ const About = () => {
             className="relative"
           >
             <Image
-            height={200}
-            width={200}
-              src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+              src={aboutimg}
               alt="মাদরাসার ক্লাসরুম"
               className="rounded-2xl shadow-2xl w-full h-80 object-cover"
-              loading="lazy"
+              priority
+              sizes="(max-width: 1024px) 100vw, 50vw"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
           </motion.div>

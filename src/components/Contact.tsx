@@ -12,18 +12,20 @@
         message: ''
       });
 
-      const handleSubmit = (e) => {
+      const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
         toast.success('আপনার বার্তা সফলভাবে পাঠানো হয়েছে!');
         setFormData({ name: '', email: '', phone: '', message: '' });
       };
 
-      const handleChange = (e) => {
-        setFormData({
-          ...formData,
-          [e.target.name]: e.target.value
-        });
-      };
+      const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+  ) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value
+    });
+  };
 
       return (
         <section className="py-20 bg-gray-50">
@@ -60,8 +62,8 @@
                     <div>
                       <h4 className="font-semibold text-slate-900 mb-1">ঠিকানা</h4>
                       <p className="text-slate-600">
-                        ১২৩ মাদরাসা রোড<br />
-                        ঢাকা - ১২০০, বাংলাদেশ
+                        চতুরা বাজার সোনার জুম্মা<br />
+                        রাজারহাট কুড়িগ্রাম, বাংলাদেশ
                       </p>
                     </div>
                   </div>
@@ -72,7 +74,7 @@
                     </div>
                     <div>
                       <h4 className="font-semibold text-slate-900 mb-1">ফোন</h4>
-                      <p className="text-slate-600">+৮৮০ ১৭১২ ৩৪৫৬৭৮</p>
+                      <p className="text-slate-600">01603010103</p>
                     </div>
                   </div>
 
@@ -82,7 +84,7 @@
                     </div>
                     <div>
                       <h4 className="font-semibold text-slate-900 mb-1">ইমেইল</h4>
-                      <p className="text-slate-600">info@darussalam.edu.bd</p>
+                      <p className="text-slate-600">chotura.madrasha@gmail.com</p>
                     </div>
                   </div>
 

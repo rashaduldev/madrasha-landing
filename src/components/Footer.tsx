@@ -28,17 +28,17 @@ import Link from 'next/link';
                   <div className="flex items-start space-x-3">
                     <MapPin className="h-5 w-5 text-emerald-400 mt-0.5 flex-shrink-0" />
                     <p className="text-gray-300 text-sm">
-                      ১২৩ মাদরাসা রোড<br />
-                      ঢাকা - ১২০০, বাংলাদেশ
+                      চতুরা বাজার সোনার জুম্মা<br />
+                        রাজারহাট কুড়িগ্রাম, বাংলাদেশ
                     </p>
                   </div>
                   <div className="flex items-center space-x-3">
                     <Phone className="h-5 w-5 text-emerald-400 flex-shrink-0" />
-                    <p className="text-gray-300 text-sm">+৮৮০ ১৭১২ ৩৪৫৬৭৮</p>
+                    <p className="text-gray-300 text-sm">01603010103</p>
                   </div>
                   <div className="flex items-center space-x-3">
                     <Mail className="h-5 w-5 text-emerald-400 flex-shrink-0" />
-                    <p className="text-gray-300 text-sm">info@darussalam.edu.bd</p>
+                    <p className="text-gray-300 text-sm">chotura.madrasha@gmail.com</p>
                   </div>
                 </div>
               </div>

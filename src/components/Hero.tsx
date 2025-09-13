@@ -4,6 +4,7 @@ import React from 'react';
     import { BookOpen, Users, Award } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
+import heroimg from "../../public/images/hero.jpg"
 
     const Hero = () => {
       const stats = [
@@ -45,21 +46,20 @@ import Link from 'next/link';
               </motion.div>
 
               <motion.div
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                className="relative"
-              >
-                <Image
-                height={100}
-                width={100}
-                  src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                  alt="মাদরাসার ছবি"
-                  className="rounded-2xl shadow-2xl w-full h-96 object-cover"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
-              </motion.div>
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="relative"
+            >
+              <Image
+                src={heroimg}
+                alt="মাদরাসার ছবি"
+                className="rounded-2xl shadow-2xl w-full h-96 object-cover"
+                priority
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
+            </motion.div>
             </div>
 
             <motion.div
